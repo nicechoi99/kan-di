@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "KAN-DI: Discriminative Bayesian Optimization with a Kolmogorov–Arnold Prior"
-message: "If you use this software, please cite both the software and the paper."
+message: "If you use this software, please cite it as below."
 type: software
 authors:
   - given-names: Jaehyeong
@@ -9,15 +9,12 @@ authors:
   - given-names: Damdae
     family-names: Park
     affiliation: "Chungnam National University"
-    email: damdaepark@cnu.ac.kr
   - given-names: Kyeongsu
     family-names: Kim
     affiliation: "Korea Institute of Science and Technology"
-    email: kyeongsu@kist.re.kr
   - given-names: Ung
     family-names: Lee
     affiliation: "Sogang University"
-    email: ulee@sogang.ac.kr
 abstract: >-
   Reference implementation of KAN-DI, the acquisition at the core of the
   KAN-DoE framework. Bayesian optimization uses a pruned Kolmogorov–Arnold
@@ -38,22 +35,3 @@ keywords:
   - descriptor discovery
   - design of experiments
   - materials informatics
-preferred-citation:
-  type: unpublished
-  title: "Experimental Design for Descriptor Discovery: Kolmogorov–Arnold Prior with Discriminative Bayesian Optimization"
-  notes: "Manuscript submitted."
-  authors:
-    - given-names: Jaehyeong
-      family-names: Choi
-    - given-names: Damdae
-      family-names: Park
-    - given-names: Muhammad Dzulfahmi
-      family-names: Ramadhan
-    - given-names: Changsu
-      family-names: Kim
-    - given-names: Ki Bong
-      family-names: Lee
-    - given-names: Kyeongsu
-      family-names: Kim
-    - given-names: Ung
-      family-names: Lee

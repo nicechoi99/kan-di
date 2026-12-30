@@ -207,6 +207,5 @@ CITATION.cff, LICENSE, NOTICE
 
 ## Citation
 
-- Paper: manuscript submitted.
-- Software: Choi, J., Park, D., Kim, K. & Lee, U. *KAN-DI: Discriminative Bayesian Optimization with a Kolmogorov–Arnold Prior*. Zenodo, https://doi.org/10.5281/zenodo.22652792.
+- *KAN-DI: Discriminative Bayesian Optimization with a Kolmogorov–Arnold Prior*. Zenodo, https://doi.org/10.5281/zenodo.22652792.
 - The concept DOI resolves to the latest release. Metadata: `CITATION.cff`.
